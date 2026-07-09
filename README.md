@@ -32,7 +32,7 @@ Software Development Engineer | MERN Stack Developer | AI Builder
 
 </div>
 
-🎓 B.Tech CSE (AIML) @ NIET Greater Noida
+🎓 B.Tech CSE (AIML) 
 
 💻 Passionate about building scalable web applications and AI-powered solutions.
 
