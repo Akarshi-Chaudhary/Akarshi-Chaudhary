@@ -113,9 +113,9 @@ Machine Learning-based crop recommendation system using soil and environmental p
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Akarshi-Chaudhary&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Akarshi-Chaudhary&show_icons=true&theme=tokyonight"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Akarshi-Chaudhary&theme=tokyonight"/>
+<img height="170" src="https://streak-stats.demolab.com?user=Akarshi-Chaudhary&theme=tokyonight"/>
 
 </p>
 
